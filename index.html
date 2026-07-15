@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Jack Amsterdam | React, Node.js and TypeScript Software Engineer</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Frontend-focused full-stack software engineer building React, TypeScript, Node.js and MySQL applications, with enterprise CRM experience and modern AI-agent workflow expertise.">
+<meta property="og:title" content="Jack Amsterdam | React, Node.js and TypeScript Software Engineer">
+<meta property="og:description" content="Frontend-focused full-stack software engineer building React, TypeScript, Node.js and MySQL applications, with enterprise CRM experience and modern AI-agent workflow expertise.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="images/portrait.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='13' fill='%23181c22'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-style='italic' font-size='27' fill='%23f6f4ef' text-anchor='middle'%3EJA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..600&amp;family=Instrument+Sans:wght@400..700&amp;family=JetBrains+Mono:wght@400..600&amp;display=swap" rel="stylesheet">
+<style>
+:root{--accent:#3d6a9e;--accent-deep:color-mix(in srgb,var(--accent) 72%,#181c22);--accent-lift:color-mix(in srgb,var(--accent) 52%,#f6f4ef)}
+html{scroll-behavior:smooth}
+body{margin:0;background:#f6f4ef;color:#181c22;font-family:'Instrument Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;text-rendering:optimizeLegibility}
+a{color:var(--accent-deep)}a:hover{color:var(--accent)}
+::selection{background:color-mix(in srgb,var(--accent) 24%,transparent)}
+button,input,textarea,select{font:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+input::placeholder,textarea::placeholder{color:#878e99}
+input[aria-invalid="true"],textarea[aria-invalid="true"]{border-color:#c96f52!important}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+@keyframes nav-compact{from{padding-top:18px;padding-bottom:18px}to{padding-top:10px;padding-bottom:10px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jack Amsterdam","jobTitle":"Full-Stack Software Engineer","email":"mailto:JackAmsterdam@gmail.com","sameAs":["https://github.com/jackamsterdam","https://www.linkedin.com/in/jack-amsterdam/","https://wakatime.com/@jackamsterdam"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"Rutgers University"},{"@type":"EducationalOrganization","name":"John Bryce College"}],"knowsAbout":["React","TypeScript","Node.js","Express","MySQL","MongoDB","Angular","Vue.js","Microsoft Dynamics 365 CRM","Agentic AI development"],"nationality":{"@type":"Country","name":"United States"}}</script>
+</helmet>
+
+<a href="#main" style="position:fixed;left:16px;top:-64px;z-index:200;background:#181c22;color:#f6f4ef;padding:10px 16px;border-radius:6px;font-size:14px;text-decoration:none;transition:top .15s" style-focus="top:16px">Skip to content</a>
+
+<header style="position:fixed;top:0;left:0;right:0;z-index:90;background:color-mix(in srgb,#f6f4ef 88%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid rgba(24,28,34,0.1)">
+  <nav aria-label="Primary" style="max-width:1240px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px clamp(20px,4vw,44px);animation:nav-compact linear both;animation-timeline:scroll();animation-range:0px 180px">
+    <a href="#top" style="font-family:'Newsreader',serif;font-style:italic;font-weight:500;font-size:21px;color:#181c22;text-decoration:none;white-space:nowrap">Jack Amsterdam<span style="color:var(--accent)">.</span></a>
+    <sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ true }}">
+      <div style="display:flex;align-items:center;gap:clamp(16px,2.4vw,28px)">
+        <a href="#work" style="font-size:14px;font-weight:500;color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">Work</a>
+        <a href="#experience" style="font-size:14px;font-weight:500;color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">Experience</a>
+        <a href="#ai-engineering" style="font-size:14px;font-weight:500;color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">AI Engineering</a>
+        <a href="#about" style="font-size:14px;font-weight:500;color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">About</a>
+        <a href="#freelance" style="font-size:14px;font-weight:500;color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">Freelance</a>
+        <a href="#contact" style="font-size:14px;font-weight:500;color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">Contact</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:12px">
+        <a href="#contact" onClick="{{ requestResume }}" style="display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:#181c22;text-decoration:none;border:1px solid rgba(24,28,34,0.3);border-radius:6px;padding:9px 15px;transition:border-color .18s,color .18s;white-space:nowrap" style-hover="border-color:var(--accent);color:var(--accent-deep)">Request Résumé</a>
+        <a href="#contact" onClick="{{ pickFreeNav }}" style="display:inline-flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;background:#181c22;color:#f6f4ef;text-decoration:none;border:1px solid #181c22;border-radius:6px;padding:9px 16px;transition:background .18s,border-color .18s;white-space:nowrap" style-hover="background:var(--accent);border-color:var(--accent)">Let’s Talk</a>
+      </div>
+    </sc-if>
+    <sc-if value="{{ isMobile }}" hint-placeholder-val="{{ false }}">
+      <button type="button" onClick="{{ toggleMenu }}" aria-expanded="{{ menuOpen }}" style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;background:transparent;border:1px solid rgba(24,28,34,0.3);border-radius:6px;padding:11px 16px;color:#181c22;cursor:pointer">{{ menuLabel }}</button>
+    </sc-if>
+  </nav>
+  <sc-if value="{{ menuOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="border-top:1px solid rgba(24,28,34,0.1);padding:6px 24px 26px;max-height:calc(100vh - 76px);overflow:auto">
+      <div style="display:flex;flex-direction:column">
+        <a href="#work" onClick="{{ closeMenu }}" style="padding:15px 2px;font-size:17px;font-weight:600;color:#181c22;text-decoration:none;border-bottom:1px solid rgba(24,28,34,0.08)">Work</a>
+        <a href="#experience" onClick="{{ closeMenu }}" style="padding:15px 2px;font-size:17px;font-weight:600;color:#181c22;text-decoration:none;border-bottom:1px solid rgba(24,28,34,0.08)">Experience</a>
+        <a href="#ai-engineering" onClick="{{ closeMenu }}" style="padding:15px 2px;font-size:17px;font-weight:600;color:#181c22;text-decoration:none;border-bottom:1px solid rgba(24,28,34,0.08)">AI Engineering</a>
+        <a href="#about" onClick="{{ closeMenu }}" style="padding:15px 2px;font-size:17px;font-weight:600;color:#181c22;text-decoration:none;border-bottom:1px solid rgba(24,28,34,0.08)">About</a>
+        <a href="#freelance" onClick="{{ closeMenu }}" style="padding:15px 2px;font-size:17px;font-weight:600;color:#181c22;text-decoration:none;border-bottom:1px solid rgba(24,28,34,0.08)">Freelance</a>
+        <a href="#contact" onClick="{{ closeMenu }}" style="padding:15px 2px;font-size:17px;font-weight:600;color:#181c22;text-decoration:none;border-bottom:1px solid rgba(24,28,34,0.08)">Contact</a>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:20px">
+        <a href="#contact" onClick="{{ requestResume }}" style="flex:1 1 160px;text-align:center;font-size:14.5px;font-weight:600;color:#181c22;text-decoration:none;border:1px solid rgba(24,28,34,0.3);border-radius:6px;padding:13px 16px">Request Résumé</a>
+        <a href="#contact" onClick="{{ pickFreeNav }}" style="flex:1 1 160px;text-align:center;font-size:14.5px;font-weight:600;background:#181c22;color:#f6f4ef;text-decoration:none;border-radius:6px;padding:13px 16px">Let’s Talk</a>
+      </div>
+    </div>
+  </sc-if>
+</header>
+
+<main id="main">
+
+<section id="top" data-screen-label="Hero" style="padding:clamp(118px,15vh,168px) clamp(20px,5vw,56px) 0">
+  <div style="max-width:1240px;margin:0 auto">
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(36px,5vw,76px);align-items:flex-start">
+      <div style="flex:1.4 1 520px;min-width:min(100%,300px);animation:rise .7s cubic-bezier(.22,.61,.36,1) both">
+        <p style="font-family:'JetBrains Mono',monospace;font-size:12.5px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--accent);margin:0">Full-Stack Software Engineer</p>
+        <h1 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(46px,6.6vw,94px);line-height:1.02;letter-spacing:-0.015em;margin:20px 0 26px">
+          <span style="display:block">Built from first principles.</span>
+          <em style="display:block;font-style:italic;color:var(--accent)">Accelerated by AI.</em>
+        </h1>
+        <p style="font-size:clamp(17px,1.6vw,19.5px);line-height:1.6;color:#3d434d;max-width:56ch;margin:0 0 14px;text-wrap:pretty">I build complete web applications with React, TypeScript, Node.js and MySQL — from relational data and secure APIs to responsive interfaces, real-time systems and cloud deployment.</p>
+        <p style="font-size:15.5px;line-height:1.65;color:#70767f;max-width:60ch;margin:0 0 22px;text-wrap:pretty">Six years of sustained learning and building, enterprise software experience, and a current focus on agentic development with Claude Code and Cowork.</p>
+        <p style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.14em;text-transform:uppercase;color:#3d434d;margin:0 0 30px">Remote &nbsp;·&nbsp; US Citizen &nbsp;·&nbsp; EU Work Authorization &nbsp;·&nbsp; Available for Global Teams</p>
+        <div style="display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin:0 0 26px">
+          <a href="#work" onClick="{{ evt.heroWork }}" style="display:inline-flex;align-items:center;gap:9px;background:#181c22;color:#f6f4ef;font-weight:600;font-size:15.5px;padding:15px 26px;border-radius:6px;text-decoration:none;border:1px solid #181c22;transition:background .18s,border-color .18s,transform .18s" style-hover="background:var(--accent);border-color:var(--accent);transform:translateY(-1px)">Explore My Engineering Work <span aria-hidden="true">↓</span></a>
+          <a href="#contact" onClick="{{ requestResume }}" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#181c22;font-weight:600;font-size:15.5px;padding:15px 24px;border-radius:6px;text-decoration:none;border:1px solid rgba(24,28,34,0.32);transition:border-color .18s,color .18s" style-hover="border-color:var(--accent);color:var(--accent-deep)">Request Résumé</a>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:22px;font-family:'JetBrains Mono',monospace;font-size:13px">
+          <a href="https://github.com/jackamsterdam" target="_blank" rel="noopener noreferrer" onClick="{{ evt.github }}" style="color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/jack-amsterdam/" target="_blank" rel="noopener noreferrer" onClick="{{ evt.linkedin }}" style="color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">LinkedIn ↗</a>
+          <a href="https://wakatime.com/@jackamsterdam" target="_blank" rel="noopener noreferrer" onClick="{{ evt.wakatime }}" style="color:#3d434d;text-decoration:none" style-hover="color:var(--accent-deep)">WakaTime ↗</a>
+        </div>
+      </div>
+      <figure style="flex:1 1 300px;max-width:420px;min-width:min(100%,270px);margin:0;position:relative;animation:rise .9s .1s cubic-bezier(.22,.61,.36,1) both">
+        <div aria-hidden="true" style="position:absolute;inset:20px -16px -16px 20px;border:1px solid rgba(24,28,34,0.22);border-radius:2px"></div>
+        <img src="images/portrait.jpg" alt="Jack Amsterdam — professional portrait" style="display:block;width:100%;aspect-ratio:751/893;object-fit:cover;mix-blend-mode:multiply;filter:saturate(0.96) contrast(1.03);position:relative;border-radius:2px">
+        <figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#70767f;margin-top:16px">Jack Amsterdam · Full-Stack Software Engineer</figcaption>
+      </figure>
+    </div>
+    <div style="margin-top:clamp(48px,7vw,80px);border-top:1px solid rgba(24,28,34,0.14);border-bottom:1px solid rgba(24,28,34,0.14);display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr))">
+      <div style="padding:22px 22px 24px;border-left:1px solid rgba(24,28,34,0.1)"><div style="font-family:'Newsreader',serif;font-weight:500;font-size:31px;line-height:1">3+</div><div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#70767f;margin-top:9px">Years professional experience</div></div>
+      <div style="padding:22px 22px 24px;border-left:1px solid rgba(24,28,34,0.1)"><div style="font-family:'Newsreader',serif;font-weight:500;font-size:31px;line-height:1">2020</div><div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#70767f;margin-top:9px">Building software ever since</div></div>
+      <div style="padding:22px 22px 24px;border-left:1px solid rgba(24,28,34,0.1)"><div style="font-family:'Newsreader',serif;font-weight:500;font-size:31px;line-height:1">1,700+</div><div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#70767f;margin-top:9px">Publicly tracked coding hours</div></div>
+      <div style="padding:22px 22px 24px;border-left:1px solid rgba(24,28,34,0.1)"><div style="font-family:'Newsreader',serif;font-weight:500;font-size:31px;line-height:1">3.94</div><div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#70767f;margin-top:9px">GPA · Rutgers · Summa Cum Laude</div></div>
+      <div style="padding:22px 22px 24px;border-left:1px solid rgba(24,28,34,0.1)"><div style="font-family:'Newsreader',serif;font-weight:500;font-size:31px;line-height:1">DB → Cloud</div><div style="font-family:'JetBrains Mono',monospace;font-size:10.5px;letter-spacing:0.12em;text-transform:uppercase;color:#70767f;margin-top:9px">Full-stack delivery range</div></div>
+    </div>
+    <div style="padding:16px 0 0;display:flex;flex-wrap:wrap;gap:10px 36px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#70767f">
+      <span>RECRUITERS → <a href="#experience" style="color:var(--accent-deep)">Experience</a> · <a href="#contact" onClick="{{ requestResume }}" style="color:var(--accent-deep)">Request résumé</a></span>
+      <span>ENGINEERING MANAGERS → <a href="#work" style="color:var(--accent-deep)">Flagship case study</a> · <a href="#vac-architecture" style="color:var(--accent-deep)">Architecture</a></span>
+      <span>FOUNDERS → <a href="#freelance" style="color:var(--accent-deep)">Freelance</a></span>
+    </div>
+  </div>
+</section>
+
+<section id="practice" data-screen-label="Six Years of Deliberate Practice" style="padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin:0">01 — Practice</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 20px">Six Years of Deliberate Practice</h2>
+    <p style="font-size:17px;line-height:1.65;color:#3d434d;max-width:72ch;margin:0 0 clamp(40px,5vw,64px);text-wrap:pretty">I did not enter software engineering through a shortcut. Since 2020 I have invested thousands of hours studying, building, debugging and learning how complete systems work — more than 1,700 of them publicly tracked on WakaTime since 2022, and many more off the tracker.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(40px,5vw,72px);align-items:flex-start">
+      <ol style="flex:1.2 1 480px;min-width:min(100%,300px);list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:36px">
+        <li style="border-left:1px solid rgba(24,28,34,0.16);padding-left:26px;position:relative"><span aria-hidden="true" style="position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)"></span><div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.1em;color:var(--accent-deep)">2020</div><h3 style="font-size:17px;font-weight:600;margin:8px 0 6px">A deliberate career change</h3><p style="font-size:15.5px;line-height:1.65;color:#3d434d;margin:0;max-width:62ch;text-wrap:pretty">Transitioned from finance and operations — ETF operations at BNY Mellon, a management role at Sigma/Andbank — into software engineering, bringing analytical discipline, attention to detail and professional accountability.</p></li>
+        <li style="border-left:1px solid rgba(24,28,34,0.16);padding-left:26px;position:relative"><span aria-hidden="true" style="position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)"></span><div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.1em;color:var(--accent-deep)">2021–2022</div><h3 style="font-size:17px;font-weight:600;margin:8px 0 6px">Formal foundation</h3><p style="font-size:15.5px;line-height:1.65;color:#3d434d;margin:0;max-width:62ch;text-wrap:pretty">Completed an intensive year-long full-stack development program at John Bryce College and built numerous frontend, backend and full-stack applications.</p></li>
+        <li style="border-left:1px solid rgba(24,28,34,0.16);padding-left:26px;position:relative"><span aria-hidden="true" style="position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)"></span><div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.1em;color:var(--accent-deep)">2022</div><h3 style="font-size:17px;font-weight:600;margin:8px 0 6px">Flagship builds — before AI assistants</h3><p style="font-size:15.5px;line-height:1.65;color:#3d434d;margin:0;max-width:62ch;text-wrap:pretty">Built complete applications with React, Angular, TypeScript, Node.js, MySQL and MongoDB — authentication, real-time communication, admin tooling — before generative coding assistants became part of the workflow.</p></li>
+        <li style="border-left:1px solid rgba(24,28,34,0.16);padding-left:26px;position:relative"><span aria-hidden="true" style="position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)"></span><div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.1em;color:var(--accent-deep)">2023–2025</div><h3 style="font-size:17px;font-weight:600;margin:8px 0 6px">Enterprise delivery</h3><p style="font-size:15.5px;line-height:1.65;color:#3d434d;margin:0;max-width:62ch;text-wrap:pretty">Delivered enterprise Microsoft Dynamics 365 CRM solutions remotely through Matrix across multiple client engagements — including global shipping (ZIM Integrated Shipping Services) and healthcare.</p></li>
+        <li style="border-left:1px solid rgba(24,28,34,0.16);padding-left:26px;position:relative"><span aria-hidden="true" style="position:absolute;left:-5px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--accent)"></span><div style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.1em;color:var(--accent-deep)">2025–2026</div><h3 style="font-size:17px;font-weight:600;margin:8px 0 6px">Agentic engineering</h3><p style="font-size:15.5px;line-height:1.65;color:#3d434d;margin:0;max-width:62ch;text-wrap:pretty">Expanded deeply into AI-assisted and agentic software engineering: Claude Code, Cowork, reusable skills, plugins, specialized agents and verification-driven development workflows.</p></li>
+      </ol>
+      <aside style="flex:1 1 360px;max-width:520px;min-width:min(100%,290px);position:sticky;top:96px">
+        <figure style="margin:0;background:#fdfcf9;border:1px solid rgba(24,28,34,0.12);border-radius:12px;overflow:hidden;box-shadow:0 1px 2px rgba(24,28,34,0.05)">
+          <img src="images/wakatime.jpg" alt="WakaTime profile for @jackamsterdam showing 1,770 tracked hours since January 2022 with TypeScript as the leading language" loading="lazy" style="display:block;width:100%;border-bottom:1px solid rgba(24,28,34,0.1)">
+          <figcaption style="padding:20px 22px 22px">
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <div style="display:flex;gap:12px;align-items:baseline"><span style="font-family:'Newsreader',serif;font-size:22px;font-weight:500;min-width:86px">1,700+</span><span style="font-size:13.5px;color:#3d434d">publicly tracked coding hours</span></div>
+              <div style="display:flex;gap:12px;align-items:baseline"><span style="font-family:'Newsreader',serif;font-size:22px;font-weight:500;min-width:86px;font-style:italic">TS</span><span style="font-size:13.5px;color:#3d434d">TypeScript — dominant tracked language</span></div>
+              <div style="display:flex;gap:12px;align-items:baseline"><span style="font-family:'Newsreader',serif;font-size:22px;font-weight:500;min-width:86px">2022</span><span style="font-size:13.5px;color:#3d434d">consistent development activity since January</span></div>
+            </div>
+            <p style="font-size:12.5px;line-height:1.6;color:#70767f;font-style:italic;margin:16px 0 10px;border-top:1px solid rgba(24,28,34,0.08);padding-top:14px">WakaTime reflects tracked editor activity only — it does not include all professional work, study, research or project planning.</p>
+            <a href="https://wakatime.com/@jackamsterdam" target="_blank" rel="noopener noreferrer" onClick="{{ evt.wakatime }}" style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent-deep)">wakatime.com/@jackamsterdam ↗</a>
+          </figcaption>
+        </figure>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="work" data-screen-label="Case Studies" style="background:#edeae2;border-top:1px solid rgba(24,28,34,0.08);border-bottom:1px solid rgba(24,28,34,0.08);padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin:0">02 — Selected Work</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 20px">Case Studies</h2>
+    <p style="font-size:17px;line-height:1.65;color:#3d434d;max-width:70ch;margin:0;text-wrap:pretty">Complete, deployed applications — designed, built and shipped end-to-end by one engineer, before generative coding assistants were part of the workflow.</p>
+
+    <article style="background:#fdfcf9;border:1px solid rgba(24,28,34,0.12);border-radius:16px;padding:clamp(26px,4vw,56px);margin-top:44px;box-shadow:0 1px 3px rgba(24,28,34,0.05)">
+      <p style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin:0">Flagship Case Study · 2022 · Built pre-AI</p>
+      <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(28px,3.6vw,44px);line-height:1.08;margin:14px 0 18px">A Real-Time Full-Stack Vacation Platform</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px">
+        <sc-for list="{{ vacTech }}" as="t" hint-placeholder-count="9"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#3d434d;border:1px solid rgba(24,28,34,0.16);border-radius:999px;padding:5px 12px;white-space:nowrap">{{ t }}</span></sc-for>
+      </div>
+      <p style="font-size:16.5px;line-height:1.7;color:#3d434d;max-width:76ch;margin:0 0 30px;text-wrap:pretty">I designed and built an end-to-end vacation management platform in which users register, explore destinations and follow vacations, while administrators manage listings through a protected dashboard. Socket.io synchronizes relevant changes across connected clients in real time.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <figure style="flex:1.6 1 420px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/vac-home.jpg" alt="Vacations by Jack — admin dashboard with vacation cards, search, edit and delete" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">Admin dashboard — live catalog, edit &amp; delete</figcaption></figure>
+        <figure style="flex:1.2 1 340px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/vac-followed.jpg" alt="Vacations by Jack — a user's followed vacations list" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">User view — followed vacations</figcaption></figure>
+        <figure style="flex:1 1 300px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/vac-add.jpg" alt="Vacations by Jack — add vacation form with validated fields" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">Add vacation — validated MUI form</figcaption></figure>
+        <figure style="flex:1 1 300px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/vac-login.jpg" alt="Vacations by Jack — login screen" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">JWT-secured login</figcaption></figure>
+        <figure style="flex:1.2 1 340px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/vac-db.jpg" alt="phpMyAdmin view of the vacations table in MySQL" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">Relational data — vacations table, MySQL</figcaption></figure>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:13px;margin:30px 0 8px">
+        <a href="https://vacationsbyjack.herokuapp.com/login" target="_blank" rel="noopener noreferrer" onClick="{{ evt.vacLive }}" style="display:inline-flex;align-items:center;gap:9px;background:#181c22;color:#f6f4ef;font-weight:600;font-size:14.5px;padding:13px 22px;border-radius:6px;text-decoration:none;border:1px solid #181c22;transition:background .18s,border-color .18s" style-hover="background:var(--accent);border-color:var(--accent)">View Live Application ↗</a>
+        <a href="https://github.com/jackamsterdam/Followers-React-Node-mysql-Project" target="_blank" rel="noopener noreferrer" onClick="{{ evt.vacRepo }}" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#181c22;font-weight:600;font-size:14.5px;padding:13px 20px;border-radius:6px;text-decoration:none;border:1px solid rgba(24,28,34,0.32);transition:border-color .18s,color .18s" style-hover="border-color:var(--accent);color:var(--accent-deep)">Explore the Code ↗</a>
+        <a href="#vac-architecture" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#3d434d;font-weight:600;font-size:14.5px;padding:13px 12px;border-radius:6px;text-decoration:none" style-hover="color:var(--accent-deep)">View Architecture ↓</a>
+      </div>
+
+      <h4 style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#70767f;margin:36px 0 6px">What it demonstrates</h4>
+      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2px 32px">
+        <sc-for list="{{ vacDemos }}" as="d" hint-placeholder-count="14"><li style="display:flex;gap:11px;padding:8px 0;border-bottom:1px solid rgba(24,28,34,0.06);font-size:14.5px;color:#3d434d;line-height:1.5"><span aria-hidden="true" style="color:var(--accent);flex:none">—</span><span>{{ d }}</span></li></sc-for>
+      </ul>
+
+      <div id="vac-architecture" style="background:#14171d;border-radius:14px;padding:clamp(24px,4vw,44px);margin-top:40px;scroll-margin-top:96px">
+        <h4 style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent-lift);margin:0 0 26px">System Architecture</h4>
+        <div style="display:grid;grid-template-columns:1fr auto;gap:clamp(16px,3vw,36px)">
+          <div style="display:flex;flex-direction:column;max-width:620px;width:100%;margin:0 auto">
+            <div style="border:1px solid rgba(232,230,223,0.2);background:rgba(246,244,239,0.04);border-radius:8px;padding:13px 18px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:13.5px;color:#e8e6df">React Client<span style="display:block;font-size:10.5px;letter-spacing:0.08em;color:#9aa1ab;margin-top:4px">React · TypeScript · Redux · MUI</span></div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent-lift);font-family:'JetBrains Mono',monospace;font-size:15px;line-height:1;padding:7px 0">↓</div>
+            <div style="border:1px solid rgba(232,230,223,0.2);background:rgba(246,244,239,0.04);border-radius:8px;padding:13px 18px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:13.5px;color:#e8e6df">State &amp; Services<span style="display:block;font-size:10.5px;letter-spacing:0.08em;color:#9aa1ab;margin-top:4px">models · services · app state</span></div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent-lift);font-family:'JetBrains Mono',monospace;font-size:15px;line-height:1;padding:7px 0">↓</div>
+            <div style="border:1px solid rgba(232,230,223,0.2);background:rgba(246,244,239,0.04);border-radius:8px;padding:13px 18px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:13.5px;color:#e8e6df">Express REST API<span style="display:block;font-size:10.5px;letter-spacing:0.08em;color:#9aa1ab;margin-top:4px">Node.js · layered routing</span></div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent-lift);font-family:'JetBrains Mono',monospace;font-size:15px;line-height:1;padding:7px 0">↓</div>
+            <div style="border:1px solid var(--accent-lift);background:rgba(246,244,239,0.04);border-radius:8px;padding:13px 18px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:13.5px;color:#e8e6df">Authentication &amp; Validation<span style="display:block;font-size:10.5px;letter-spacing:0.08em;color:#9aa1ab;margin-top:4px">JWT · Joi · rate limiting · security middleware</span></div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent-lift);font-family:'JetBrains Mono',monospace;font-size:15px;line-height:1;padding:7px 0">↓</div>
+            <div style="border:1px solid rgba(232,230,223,0.2);background:rgba(246,244,239,0.04);border-radius:8px;padding:13px 18px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:13.5px;color:#e8e6df">Business Logic<span style="display:block;font-size:10.5px;letter-spacing:0.08em;color:#9aa1ab;margin-top:4px">domain rules · centralized error handling</span></div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent-lift);font-family:'JetBrains Mono',monospace;font-size:15px;line-height:1;padding:7px 0">↓</div>
+            <div style="border:1px solid rgba(232,230,223,0.2);background:rgba(246,244,239,0.04);border-radius:8px;padding:13px 18px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:13.5px;color:#e8e6df">MySQL<span style="display:block;font-size:10.5px;letter-spacing:0.08em;color:#9aa1ab;margin-top:4px">relational data — users · vacations · follows</span></div>
+          </div>
+          <div style="writing-mode:vertical-rl;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.22em;text-transform:uppercase;color:#9aa1ab;border-left:1px dashed rgba(232,230,223,0.28);padding-left:16px;display:flex;align-items:center">⇅ Socket.io — real-time events to connected clients</div>
+        </div>
+      </div>
+
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,56px);margin-top:40px">
+        <div style="flex:1.2 1 400px;min-width:min(100%,280px)">
+          <h4 style="font-family:'Newsreader',serif;font-weight:500;font-size:26px;margin:0 0 6px">Engineering Decisions</h4>
+          <div>
+            <sc-for list="{{ vacDecisions }}" as="dec" hint-placeholder-count="7">
+              <div style="border-top:1px solid rgba(24,28,34,0.1);padding:15px 0 16px"><div style="font-size:15.5px;font-weight:600;margin-bottom:4px">{{ dec.t }}</div><p style="font-size:14.5px;line-height:1.62;color:#3d434d;margin:0;text-wrap:pretty">{{ dec.d }}</p></div>
+            </sc-for>
+          </div>
+        </div>
+        <div style="flex:1 1 320px;min-width:min(100%,280px)">
+          <h4 style="font-family:'Newsreader',serif;font-weight:500;font-size:26px;margin:0 0 10px">What I Would Modernize Today</h4>
+          <p style="font-size:14.5px;line-height:1.62;color:#3d434d;margin:0 0 18px;text-wrap:pretty">The platform still runs as it was built in 2022. Revisiting it today, I would reach for:</p>
+          <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px">
+            <sc-for list="{{ vacModern }}" as="m" hint-placeholder-count="8"><li style="display:flex;gap:11px;font-size:14.5px;color:#3d434d;border:1px dashed rgba(24,28,34,0.22);border-radius:8px;padding:10px 14px"><span aria-hidden="true" style="color:var(--accent);font-weight:700;flex:none">+</span><span>{{ m }}</span></li></sc-for>
+          </ul>
+          <p style="font-size:13.5px;line-height:1.6;color:#70767f;font-style:italic;margin:16px 0 0">Less a critique of the original than a measure of how far the craft has kept moving.</p>
+        </div>
+      </div>
+    </article>
+
+    <article style="background:#fdfcf9;border:1px solid rgba(24,28,34,0.12);border-radius:16px;padding:clamp(26px,4vw,56px);margin-top:32px;box-shadow:0 1px 3px rgba(24,28,34,0.05)">
+      <p style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;color:#70767f;margin:0">Case Study · 2022</p>
+      <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(26px,3.2vw,38px);line-height:1.1;margin:14px 0 18px">An Authenticated E-Commerce System from Catalog to Receipt</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px">
+        <sc-for list="{{ superTech }}" as="t" hint-placeholder-count="6"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#3d434d;border:1px solid rgba(24,28,34,0.16);border-radius:999px;padding:5px 12px;white-space:nowrap">{{ t }}</span></sc-for>
+      </div>
+      <p style="font-size:16px;line-height:1.7;color:#3d434d;max-width:76ch;margin:0 0 28px;text-wrap:pretty">I built a complete shopping platform with user registration, authentication, product discovery, category browsing, cart management, checkout, order processing, downloadable receipts and a protected administrator interface for product and inventory management.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:16px">
+        <figure style="flex:1 1 340px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/market-home.jpg" alt="Supermarket by Jack — landing page with live store stats and a resumable cart" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">Landing — store stats &amp; resumable cart</figcaption></figure>
+        <figure style="flex:1.3 1 380px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/market-cart.jpg" alt="Supermarket by Jack — product catalog with category tabs and a live shopping cart" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">Catalog, categories &amp; persistent cart</figcaption></figure>
+        <figure style="flex:1 1 300px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/market-checkout.jpg" alt="Supermarket by Jack — checkout with order details, shipping fields and payment" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">Checkout — order details &amp; payment</figcaption></figure>
+        <figure style="flex:1 1 300px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/market-admin.jpg" alt="Supermarket by Jack — protected admin panel for editing products and inventory" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">Admin — product &amp; inventory management</figcaption></figure>
+        <figure style="flex:1 1 300px;margin:0;border:1px solid rgba(24,28,34,0.12);border-radius:10px;overflow:hidden;background:#fff"><img src="images/market-mongo.jpg" alt="MongoDB Compass — the products collection with 170 documents" loading="lazy" style="display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top"><figcaption style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#70767f;padding:10px 14px;border-top:1px solid rgba(24,28,34,0.08)">MongoDB — products collection, 170 documents</figcaption></figure>
+      </div>
+      <h4 style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#70767f;margin:32px 0 6px">What it demonstrates</h4>
+      <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:2px 32px">
+        <sc-for list="{{ superDemos }}" as="d" hint-placeholder-count="12"><li style="display:flex;gap:11px;padding:8px 0;border-bottom:1px solid rgba(24,28,34,0.06);font-size:14.5px;color:#3d434d;line-height:1.5"><span aria-hidden="true" style="color:var(--accent);flex:none">—</span><span>{{ d }}</span></li></sc-for>
+      </ul>
+      <div style="display:flex;flex-wrap:wrap;gap:13px;align-items:center;margin:28px 0 0">
+        <a href="https://supermarketbyjack.herokuapp.com/" target="_blank" rel="noopener noreferrer" onClick="{{ evt.superLive }}" style="display:inline-flex;align-items:center;gap:9px;background:#181c22;color:#f6f4ef;font-weight:600;font-size:14.5px;padding:13px 22px;border-radius:6px;text-decoration:none;border:1px solid #181c22;transition:background .18s,border-color .18s" style-hover="background:var(--accent);border-color:var(--accent)">View Live Application ↗</a>
+        <a href="https://github.com/jackamsterdam/Major-Project-MEAN-stack-Shopping-Online" target="_blank" rel="noopener noreferrer" onClick="{{ evt.superRepo }}" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#181c22;font-weight:600;font-size:14.5px;padding:13px 20px;border-radius:6px;text-decoration:none;border:1px solid rgba(24,28,34,0.32);transition:border-color .18s,color .18s" style-hover="border-color:var(--accent);color:var(--accent-deep)">Explore the Code ↗</a>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#70767f">Deliberately second here — my primary stack today is React · Node.js · MySQL.</span>
+      </div>
+    </article>
+
+    <article style="background:#fdfcf9;border:1px solid rgba(24,28,34,0.12);border-radius:16px;padding:clamp(26px,4vw,56px);margin-top:32px;box-shadow:0 1px 3px rgba(24,28,34,0.05)">
+      <p style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;color:#70767f;margin:0">Case Study · 2022 · Backend / API</p>
+      <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(26px,3.2vw,38px);line-height:1.1;margin:14px 0 18px">A Layered, Tested REST API for Online Orders</h3>
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px">
+        <sc-for list="{{ yamTech }}" as="t" hint-placeholder-count="8"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#3d434d;border:1px solid rgba(24,28,34,0.16);border-radius:999px;padding:5px 12px;white-space:nowrap">{{ t }}</span></sc-for>
+      </div>
+      <p style="font-size:16px;line-height:1.7;color:#3d434d;max-width:76ch;margin:0 0 28px;text-wrap:pretty">Yammie Restaurant needed online ordering. I built the backend in TypeScript following Node’s layered architecture — controller, business-logic and data-access layers over MySQL — then published it as an npm package with automated tests, a seed database, a Postman collection and run instructions, so anyone can stand it up and verify it.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:clamp(24px,3.5vw,44px)">
+        <div style="flex:1.2 1 380px;min-width:min(100%,280px)">
+          <h4 style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.18em;text-transform:uppercase;color:#70767f;margin:0 0 6px">What it demonstrates</h4>
+          <ul style="list-style:none;margin:0;padding:0">
+            <sc-for list="{{ yamDemos }}" as="d" hint-placeholder-count="10"><li style="display:flex;gap:11px;padding:8px 0;border-bottom:1px solid rgba(24,28,34,0.06);font-size:14.5px;color:#3d434d;line-height:1.5"><span aria-hidden="true" style="color:var(--accent);flex:none">—</span><span>{{ d }}</span></li></sc-for>
+          </ul>
+        </div>
+        <div style="flex:1 1 300px;min-width:min(100%,270px);display:flex;flex-direction:column;gap:14px">
+          <div style="border:1px solid rgba(24,28,34,0.14);border-radius:12px;padding:20px 22px;background:#f2efe8">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#70767f;margin-bottom:14px">Layered architecture</div>
+            <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px">
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3d434d;border:1px dashed rgba(24,28,34,0.28);border-radius:999px;padding:4px 10px">sanitize · XSS</span>
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3d434d;border:1px dashed rgba(24,28,34,0.28);border-radius:999px;padding:4px 10px">rate limit · 429</span>
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3d434d;border:1px dashed rgba(24,28,34,0.28);border-radius:999px;padding:4px 10px">request logging</span>
+              <span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#3d434d;border:1px dashed rgba(24,28,34,0.28);border-radius:999px;padding:4px 10px">error handler</span>
+            </div>
+            <div style="border:1px solid rgba(24,28,34,0.2);background:#fdfcf9;border-radius:8px;padding:10px 14px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#181c22">Express Controller</div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent);font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1;padding:5px 0">↓</div>
+            <div style="border:1px solid rgba(24,28,34,0.2);background:#fdfcf9;border-radius:8px;padding:10px 14px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#181c22">Business Logic</div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent);font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1;padding:5px 0">↓</div>
+            <div style="border:1px solid rgba(24,28,34,0.2);background:#fdfcf9;border-radius:8px;padding:10px 14px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#181c22">Data Access<span style="display:block;font-size:10.5px;color:#70767f;margin-top:3px">promisified · parameterized queries</span></div>
+            <div aria-hidden="true" style="text-align:center;color:var(--accent);font-family:'JetBrains Mono',monospace;font-size:14px;line-height:1;padding:5px 0">↓</div>
+            <div style="border:1px solid rgba(24,28,34,0.2);background:#fdfcf9;border-radius:8px;padding:10px 14px;text-align:center;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:#181c22">MySQL — YammieDB</div>
+          </div>
+          <div style="background:#14171d;border-radius:12px;padding:16px 18px;overflow-x:auto">
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.9;color:#9aa1ab;white-space:nowrap"><span style="color:var(--accent-lift)">info</span> 2022-09-18 01:01:46 GET Request to /api/orders/</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.9;color:#9aa1ab;white-space:nowrap"><span style="color:var(--accent-lift)">info</span> 2022-09-18 01:02:07 GET Request to /api/productssss</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.9;color:#9aa1ab;white-space:nowrap"><span style="color:var(--accent-lift)">info</span> 2022-09-18 01:02:07 Route not found</div>
+            <div style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#7d8590;margin-top:8px">logger.log — Winston request &amp; error logging</div>
+          </div>
+        </div>
+      </div>
+      <div style="display:flex;flex-wrap:wrap;gap:13px;align-items:center;margin:28px 0 0">
+        <a href="https://github.com/jackamsterdam/Yammie-Restaurant-Jones-Backend-by-Jack-with-Typescript" target="_blank" rel="noopener noreferrer" onClick="{{ evt.yamRepo }}" style="display:inline-flex;align-items:center;gap:9px;background:#181c22;color:#f6f4ef;font-weight:600;font-size:14.5px;padding:13px 22px;border-radius:6px;text-decoration:none;border:1px solid #181c22;transition:background .18s,border-color .18s" style-hover="background:var(--accent);border-color:var(--accent)">Explore the Code ↗</a>
+        <a href="https://www.npmjs.com/package/yammie-restaurant-backend-for-jones-by-jack-in-javascript" target="_blank" rel="noopener noreferrer" onClick="{{ evt.yamNpm }}" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#181c22;font-weight:600;font-size:14.5px;padding:13px 20px;border-radius:6px;text-decoration:none;border:1px solid rgba(24,28,34,0.32);transition:border-color .18s,color .18s" style-hover="border-color:var(--accent);color:var(--accent-deep)">npm Package ↗</a>
+        <a href="https://yammie-backend-jones-by-jack.herokuapp.com/api/orders" target="_blank" rel="noopener noreferrer" onClick="{{ evt.yamLive }}" style="display:inline-flex;align-items:center;gap:9px;background:transparent;color:#3d434d;font-weight:600;font-size:14.5px;padding:13px 12px;border-radius:6px;text-decoration:none" style-hover="color:var(--accent-deep)">Live API — /api/orders ↗</a>
+        <span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#70767f">Tested with Mocha &amp; Chai — plus Postman collection &amp; REST Client file.</span>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section id="experience" data-screen-label="Enterprise Experience" style="background:#14171d;color:#e8e6df;padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent-lift);margin:0">03 — Professional Experience</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 20px">Enterprise Engineering in a Global Environment</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,72px);margin-top:34px">
+      <div style="flex:1.2 1 440px;min-width:min(100%,300px)">
+        <div style="border-left:2px solid var(--accent-lift);padding-left:20px;margin-bottom:24px">
+          <div style="font-size:19px;font-weight:600">Full-Stack Software Developer — Matrix</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:0.06em;color:#9aa1ab;margin-top:7px">Enterprise client engagements · incl. ZIM Integrated Shipping Services · 2023–2025 · Remote</div>
+        </div>
+        <p style="font-size:16px;line-height:1.7;color:#c9cdd4;max-width:66ch;margin:0 0 26px;text-wrap:pretty">Working within distributed Agile teams, I helped build and support enterprise Microsoft Dynamics 365 CRM solutions across multiple industries — including global shipping and healthcare — supporting sales, marketing, customer-service and business operations.</p>
+        <ul style="list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:2px 28px">
+          <sc-for list="{{ entPoints }}" as="p" hint-placeholder-count="10"><li style="display:flex;gap:11px;padding:8px 0;border-bottom:1px solid rgba(232,230,223,0.08);font-size:14.5px;color:#c9cdd4;line-height:1.5"><span aria-hidden="true" style="color:var(--accent-lift);flex:none">—</span><span>{{ p }}</span></li></sc-for>
+        </ul>
+        <p style="font-size:13px;line-height:1.6;color:#9aa1ab;font-style:italic;margin:24px 0 0">Enterprise details are presented at a high level to respect client confidentiality.</p>
+      </div>
+      <div style="flex:1 1 340px;min-width:min(100%,280px);display:flex;flex-direction:column;gap:18px">
+        <div style="border:1px solid rgba(232,230,223,0.14);background:rgba(246,244,239,0.03);border-radius:14px;padding:clamp(20px,3vw,30px)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#9aa1ab;margin-bottom:16px">Engagement Map</div>
+          <div style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch">
+            <div style="flex:0 1 220px;border:1px dashed var(--accent-lift);border-radius:10px;padding:16px 18px;font-family:'JetBrains Mono',monospace;font-size:13px;color:#e8e6df;display:flex;flex-direction:column;justify-content:center">Microsoft Dynamics 365 CRM<span style="font-size:10.5px;letter-spacing:0.08em;color:#9aa1ab;margin-top:6px">enterprise CRM · multiple industries</span></div>
+            <div style="flex:1 1 220px;display:grid;grid-template-columns:1fr;gap:9px">
+              <div style="border:1px solid rgba(232,230,223,0.16);border-radius:8px;padding:10px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#c9cdd4">Global shipping — ZIM</div>
+              <div style="border:1px solid rgba(232,230,223,0.16);border-radius:8px;padding:10px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#c9cdd4">Healthcare</div>
+              <div style="border:1px solid rgba(232,230,223,0.16);border-radius:8px;padding:10px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#c9cdd4">Sales &amp; marketing workflows</div>
+              <div style="border:1px solid rgba(232,230,223,0.16);border-radius:8px;padding:10px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;color:#c9cdd4">Customer-service &amp; business operations</div>
+            </div>
+          </div>
+        </div>
+        <div style="border:1px solid rgba(232,230,223,0.14);background:rgba(246,244,239,0.03);border-radius:14px;padding:clamp(20px,3vw,30px)">
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#9aa1ab;margin-bottom:16px">Delivery Pipeline · Azure DevOps · Agile Scrum</div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:'JetBrains Mono',monospace;font-size:12px">
+            <span style="border:1px solid rgba(232,230,223,0.2);border-radius:999px;padding:8px 14px;color:#e8e6df">User story</span><span aria-hidden="true" style="color:var(--accent-lift)">→</span>
+            <span style="border:1px solid rgba(232,230,223,0.2);border-radius:999px;padding:8px 14px;color:#e8e6df">Implementation</span><span aria-hidden="true" style="color:var(--accent-lift)">→</span>
+            <span style="border:1px solid rgba(232,230,223,0.2);border-radius:999px;padding:8px 14px;color:#e8e6df">QA</span><span aria-hidden="true" style="color:var(--accent-lift)">→</span>
+            <span style="border:1px solid var(--accent-lift);border-radius:999px;padding:8px 14px;color:#e8e6df">Production</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="capabilities" data-screen-label="From Foundation to Cloud" style="padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin:0">04 — Capabilities</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 20px">From Foundation to Cloud</h2>
+    <p style="font-size:17px;line-height:1.65;color:#3d434d;max-width:70ch;margin:0 0 clamp(36px,5vw,56px);text-wrap:pretty">I am comfortable working across the complete application lifecycle — from relational data and backend architecture to frontend experience, security, testing and deployment.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 clamp(32px,4vw,56px)">
+      <sc-for list="{{ capGroups }}" as="g" hint-placeholder-count="6">
+        <div style="border-top:1px solid rgba(24,28,34,0.16);padding:20px 0 30px">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:14px"><h3 style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent-deep);margin:0">{{ g.t }}</h3><span style="font-family:'JetBrains Mono',monospace;font-size:11px;color:#70767f">{{ g.n }}</span></div>
+          <ul style="list-style:none;margin:0;padding:0">
+            <sc-for list="{{ g.items }}" as="i" hint-placeholder-count="6"><li style="font-size:15px;line-height:1.9;color:#3d434d">{{ i }}</li></sc-for>
+          </ul>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<section id="ai-engineering" data-screen-label="AI Engineering" style="background:#14171d;color:#e8e6df;padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent-lift);margin:0">05 — Agentic AI</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 20px">Engineering with Agents, Not Just Prompts</h2>
+    <p style="font-size:17px;line-height:1.65;color:#c9cdd4;max-width:72ch;margin:0 0 18px;text-wrap:pretty">Over the past year I have focused deeply on agentic software development: creating structured environments in which AI systems receive durable context, specialized capabilities, acceptance criteria and verification steps.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 clamp(36px,5vw,52px)">
+      <sc-for list="{{ aiTools }}" as="t" hint-placeholder-count="7"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#c9cdd4;border:1px solid rgba(232,230,223,0.2);border-radius:999px;padding:5px 12px;white-space:nowrap">{{ t }}</span></sc-for>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,52px);align-items:flex-start">
+      <div style="flex:1 1 340px;max-width:560px;min-width:min(100%,290px)">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#9aa1ab;margin-bottom:10px">The workflow — select a stage</div>
+        <div style="border-bottom:1px solid rgba(232,230,223,0.14)">
+          <sc-for list="{{ aiSteps }}" as="s" hint-placeholder-count="8">
+            <button type="button" onClick="{{ s.pick }}" aria-pressed="{{ s.active }}" style="{{ s.style }}"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--accent-lift);min-width:30px">{{ s.num }}</span><span style="font-size:15.5px;font-weight:600">{{ s.label }}</span></button>
+          </sc-for>
+        </div>
+      </div>
+      <div style="flex:1.2 1 360px;min-width:min(100%,290px);border:1px solid rgba(232,230,223,0.14);background:rgba(246,244,239,0.03);border-radius:14px;padding:clamp(24px,4vw,40px);min-height:230px">
+        <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.18em;color:#9aa1ab">{{ aiSel.count }}</div>
+        <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(26px,3vw,34px);margin:12px 0 14px">{{ aiSel.label }}</h3>
+        <p style="font-size:16px;line-height:1.75;color:#c9cdd4;margin:0;max-width:56ch;text-wrap:pretty">{{ aiSel.desc }}</p>
+      </div>
+    </div>
+    <blockquote style="margin:clamp(44px,6vw,64px) 0 0;padding:0;border-left:2px solid var(--accent-lift);padding-left:clamp(20px,3vw,32px)">
+      <p style="font-family:'Newsreader',serif;font-style:italic;font-weight:400;font-size:clamp(22px,2.8vw,31px);line-height:1.4;margin:0;max-width:30ch;text-wrap:pretty">My goal is not to replace engineering judgment. It is to give strong engineering judgment more leverage.</p>
+    </blockquote>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:clamp(20px,3vw,32px);margin-top:clamp(40px,6vw,60px)">
+      <sc-for list="{{ aiPoints }}" as="p" hint-placeholder-count="4">
+        <div style="border-top:1px solid rgba(232,230,223,0.16);padding-top:16px"><div style="font-size:15.5px;font-weight:600;margin-bottom:7px">{{ p.t }}</div><p style="font-size:14.5px;line-height:1.65;color:#9aa1ab;margin:0;text-wrap:pretty">{{ p.d }}</p></div>
+      </sc-for>
+    </div>
+  </div>
+</section>
+
+<sc-if value="{{ showFreelance }}" hint-placeholder-val="{{ true }}">
+<section id="freelance" data-screen-label="Freelance" style="padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin:0">06 — Freelance</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 20px">Available for Selected Freelance Projects</h2>
+    <p style="font-size:17px;line-height:1.65;color:#3d434d;max-width:70ch;margin:0 0 clamp(36px,5vw,52px);text-wrap:pretty">I work with founders and small teams that need someone capable of understanding the complete product — not only one isolated screen.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(28px,4vw,48px);align-items:stretch">
+      <article style="flex:1.3 1 420px;min-width:min(100%,300px);background:#fdfcf9;border:1px solid rgba(24,28,34,0.12);border-radius:16px;padding:clamp(24px,4vw,44px);box-shadow:0 1px 3px rgba(24,28,34,0.05)">
+        <p style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent);margin:0">Confidential Startup MVP · Freelance</p>
+        <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(24px,3vw,34px);line-height:1.1;margin:12px 0 16px">Timecard Trading Platform</h3>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px">
+          <sc-for list="{{ tcTech }}" as="t" hint-placeholder-count="7"><span style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#3d434d;border:1px solid rgba(24,28,34,0.16);border-radius:999px;padding:5px 12px;white-space:nowrap">{{ t }}</span></sc-for>
+        </div>
+        <p style="font-size:15.5px;line-height:1.68;color:#3d434d;margin:0 0 18px;max-width:64ch;text-wrap:pretty">A full-stack e-commerce application for trading and reselling timecards — delivered end-to-end as a working startup MVP.</p>
+        <ul style="list-style:none;margin:0 0 24px;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:2px 26px">
+          <sc-for list="{{ tcPoints }}" as="p" hint-placeholder-count="6"><li style="display:flex;gap:11px;padding:7px 0;border-bottom:1px solid rgba(24,28,34,0.06);font-size:14.5px;color:#3d434d;line-height:1.5"><span aria-hidden="true" style="color:var(--accent);flex:none">—</span><span>{{ p }}</span></li></sc-for>
+        </ul>
+        <div style="border:1px dashed rgba(24,28,34,0.24);border-radius:10px;padding:16px 18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-family:'JetBrains Mono',monospace;font-size:12px;color:#3d434d">
+          <span style="border:1px solid rgba(24,28,34,0.2);border-radius:999px;padding:6px 12px">React client</span><span aria-hidden="true" style="color:var(--accent)">⇄</span><span style="border:1px solid rgba(24,28,34,0.2);border-radius:999px;padding:6px 12px">Node.js API</span><span aria-hidden="true" style="color:var(--accent)">→</span><span style="border:1px solid rgba(24,28,34,0.2);border-radius:999px;padding:6px 12px">Stripe</span><span style="border:1px solid rgba(24,28,34,0.2);border-radius:999px;padding:6px 12px">Socket.io</span><span style="border:1px solid rgba(24,28,34,0.2);border-radius:999px;padding:6px 12px">MySQL</span>
+        </div>
+        <p style="font-size:13px;color:#70767f;font-style:italic;margin:16px 0 0">Additional project details are available privately.</p>
+      </article>
+      <div style="flex:1 1 320px;min-width:min(100%,280px);display:flex;flex-direction:column">
+        <h3 style="font-family:'JetBrains Mono',monospace;font-size:13px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:var(--accent-deep);margin:6px 0 8px">Services</h3>
+        <ul style="list-style:none;margin:0;padding:0;flex:1">
+          <sc-for list="{{ services }}" as="s" hint-placeholder-count="8"><li style="font-size:15.5px;color:#3d434d;padding:11px 2px;border-bottom:1px solid rgba(24,28,34,0.1)">{{ s }}</li></sc-for>
+        </ul>
+        <div style="margin-top:24px">
+          <a href="#contact" onClick="{{ pickFree }}" style="display:inline-flex;align-items:center;gap:9px;background:#181c22;color:#f6f4ef;font-weight:600;font-size:15px;padding:14px 24px;border-radius:6px;text-decoration:none;border:1px solid #181c22;transition:background .18s,border-color .18s" style-hover="background:var(--accent);border-color:var(--accent)">Discuss a Freelance Project</a>
+          <p style="font-size:13px;color:#70767f;margin:14px 0 0;max-width:40ch">Freelance is selective by design — my primary focus is a full-time engineering role.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</sc-if>
+
+<section id="education" data-screen-label="Education" style="background:#edeae2;border-top:1px solid rgba(24,28,34,0.08);border-bottom:1px solid rgba(24,28,34,0.08);padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin:0">07 — Education</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 clamp(32px,4vw,44px)">An Analytical Foundation</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px">
+      <div style="background:#fdfcf9;border:1px solid rgba(24,28,34,0.12);border-radius:14px;padding:clamp(24px,3.5vw,38px)">
+        <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:28px;margin:0 0 4px">Rutgers University</h3>
+        <div style="font-size:15.5px;color:#3d434d;margin-bottom:16px">BA, Psychology &amp; Economics</div>
+        <div style="display:flex;flex-wrap:wrap;gap:8px">
+          <sc-for list="{{ rutgersHonors }}" as="h" hint-placeholder-count="5"><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--accent-deep);border:1px solid color-mix(in srgb,var(--accent) 36%,transparent);border-radius:999px;padding:5px 11px;white-space:nowrap">{{ h }}</span></sc-for>
+        </div>
+      </div>
+      <div style="background:#fdfcf9;border:1px solid rgba(24,28,34,0.12);border-radius:14px;padding:clamp(24px,3.5vw,38px)">
+        <h3 style="font-family:'Newsreader',serif;font-weight:500;font-size:28px;margin:0 0 4px">John Bryce College</h3>
+        <div style="font-size:15.5px;color:#3d434d;margin-bottom:16px">Diploma, Full-Stack Development</div>
+        <p style="font-size:14.5px;line-height:1.65;color:#3d434d;margin:0;text-wrap:pretty">A year-long intensive program covering React, Node.js, TypeScript and modern full-stack engineering — the formal core of a much longer self-directed education.</p>
+      </div>
+    </div>
+    <div style="margin-top:20px;border:1px solid rgba(24,28,34,0.14);border-radius:14px;padding:clamp(22px,3vw,32px)">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.16em;text-transform:uppercase;color:#70767f;margin-bottom:20px">Before engineering — finance &amp; operations</div>
+      <div style="display:flex;flex-wrap:wrap;gap:24px clamp(28px,4vw,56px)">
+        <div style="flex:1 1 340px;min-width:min(100%,280px)">
+          <div style="font-size:15.5px;font-weight:600">ETF Operations Analyst — BNY Mellon</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#70767f;margin:5px 0 9px">New York · 2012–2015</div>
+          <p style="font-size:14px;line-height:1.65;color:#3d434d;margin:0;text-wrap:pretty">Fund accounting, reconciliations and trade settlements for ETF operations; money movement including wires, SPOs and SWIFTs; corporate actions accurately reflected across indexes; equity, fixed-income, FX and cash break reconciliation — liaising with institutional brokers including Goldman Sachs, Merrill Lynch and Credit Suisse.</p>
+        </div>
+        <div style="flex:1 1 340px;min-width:min(100%,280px)">
+          <div style="font-size:15.5px;font-weight:600">Finance &amp; Operations Manager — Sigma Premium Wealth Management, part of Andbank</div>
+          <div style="font-family:'JetBrains Mono',monospace;font-size:11.5px;letter-spacing:0.06em;color:#70767f;margin:5px 0 9px">Global HQ · 2018–2020</div>
+          <p style="font-size:14px;line-height:1.65;color:#3d434d;margin:0;text-wrap:pretty">Oversaw financial operations for high-net-worth clients with assets exceeding $1B — reporting, investment monitoring and account management across foreign-currency holdings, stocks, bonds, dividends, alternative investments, loans and pensions, including 30+ quarterly reports.</p>
+        </div>
+      </div>
+      <p style="font-size:13px;line-height:1.6;color:#70767f;font-style:italic;margin:20px 0 0">The discipline behind my engineering — accountability, precision and financial-domain fluency. The career is software.</p>
+    </div>
+  </div>
+</section>
+
+<section id="about" data-screen-label="About" style="padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px);scroll-margin-top:20px">
+  <div style="max-width:1240px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);margin:0">08 — About</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(34px,4.4vw,56px);line-height:1.06;letter-spacing:-0.01em;margin:16px 0 clamp(28px,4vw,40px)">Self-Directed by Default</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:clamp(36px,5vw,72px)">
+      <div style="flex:1.4 1 460px;min-width:min(100%,300px)">
+        <p style="font-size:17px;line-height:1.75;color:#3d434d;margin:0 0 18px;max-width:68ch;text-wrap:pretty">I am a highly self-directed software engineer who learns by going deeply into how systems work. I transitioned into engineering in 2020 after working in finance and operations, then spent years studying, building full-stack applications and developing the technical foundation that led into professional enterprise work.</p>
+        <p style="font-size:17px;line-height:1.75;color:#3d434d;margin:0;max-width:68ch;text-wrap:pretty">I enjoy taking complicated problems apart, learning unfamiliar systems and turning requirements into reliable software. My current focus is combining strong frontend and full-stack fundamentals with agentic AI workflows that improve research, implementation and quality assurance.</p>
+      </div>
+      <dl style="flex:1 1 280px;min-width:min(100%,260px);margin:0;display:flex;flex-direction:column;gap:0">
+        <div style="border-top:1px solid rgba(24,28,34,0.14);padding:13px 0;display:flex;gap:16px"><dt style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#70767f;flex:0 0 110px;padding-top:2px">Base</dt><dd style="margin:0;font-size:15px;color:#181c22">Remote</dd></div>
+        <div style="border-top:1px solid rgba(24,28,34,0.14);padding:13px 0;display:flex;gap:16px"><dt style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#70767f;flex:0 0 110px;padding-top:2px">Citizenship</dt><dd style="margin:0;font-size:15px;color:#181c22">US Citizen · EU work authorization</dd></div>
+        <div style="border-top:1px solid rgba(24,28,34,0.14);padding:13px 0;display:flex;gap:16px"><dt style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#70767f;flex:0 0 110px;padding-top:2px">Core stack</dt><dd style="margin:0;font-size:15px;color:#181c22">React · TypeScript · Node.js · MySQL</dd></div>
+        <div style="border-top:1px solid rgba(24,28,34,0.14);padding:13px 0;display:flex;gap:16px"><dt style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#70767f;flex:0 0 110px;padding-top:2px">Currently</dt><dd style="margin:0;font-size:15px;color:#181c22">Agentic AI engineering — Claude Code &amp; Cowork</dd></div>
+        <div style="border-top:1px solid rgba(24,28,34,0.14);border-bottom:1px solid rgba(24,28,34,0.14);padding:13px 0;display:flex;gap:16px"><dt style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#70767f;flex:0 0 110px;padding-top:2px">Open to</dt><dd style="margin:0;font-size:15px;color:#181c22">Full-time roles · selected freelance</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section id="contact" data-screen-label="Contact" style="background:#101318;color:#e8e6df;padding:clamp(76px,10vw,128px) clamp(20px,5vw,56px) clamp(56px,7vw,88px);scroll-margin-top:20px">
+  <div style="max-width:980px;margin:0 auto">
+    <p style="font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:500;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent-lift);margin:0">09 — Contact</p>
+    <h2 style="font-family:'Newsreader',serif;font-weight:500;font-size:clamp(36px,5vw,64px);line-height:1.05;letter-spacing:-0.01em;margin:16px 0 18px">Let’s Build Something Valuable</h2>
+    <p style="font-size:17px;line-height:1.65;color:#c9cdd4;max-width:64ch;margin:0 0 34px;text-wrap:pretty">I’m available for remote software-engineering opportunities and selected freelance projects. Tell me about the role, product or technical challenge.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;margin-bottom:28px">
+      <button type="button" onClick="{{ pickRole }}" aria-pressed="{{ formIsRole }}" style="{{ roleBtnStyle }}"><span style="display:block;font-size:15.5px;font-weight:600">I’m Hiring for a Role</span><span style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#9aa1ab;margin-top:5px">Full-time · remote · React / TypeScript / Node</span></button>
+      <button type="button" onClick="{{ pickFree }}" aria-pressed="{{ formIsFree }}" style="{{ freeBtnStyle }}"><span style="display:block;font-size:15.5px;font-weight:600">I Have a Freelance Project</span><span style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;color:#9aa1ab;margin-top:5px">MVPs · APIs · real-time · AI workflows</span></button>
+    </div>
+    <form onSubmit="{{ submitContact }}" noValidate="{{ true }}" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px">
+      <div><label for="cf-name" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Name</label><input id="cf-name" name="name" required="" autocomplete="name" onInput="{{ onName }}" aria-invalid="{{ nameInvalid }}" aria-describedby="cf-name-err" style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"><sc-if value="{{ errNameOn }}" hint-placeholder-val="{{ false }}"><p id="cf-name-err" style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#e8a88d;margin:7px 0 0">{{ errName }}</p></sc-if></div>
+      <div><label for="cf-company" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Company</label><input id="cf-company" name="company" required="" autocomplete="organization" onInput="{{ onCompany }}" aria-invalid="{{ companyInvalid }}" aria-describedby="cf-company-err" style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"><sc-if value="{{ errCompanyOn }}" hint-placeholder-val="{{ false }}"><p id="cf-company-err" style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#e8a88d;margin:7px 0 0">{{ errCompany }}</p></sc-if></div>
+      <div><label for="cf-email" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Email</label><input id="cf-email" name="email" type="email" required="" autocomplete="email" onInput="{{ onEmail }}" aria-invalid="{{ emailInvalid }}" aria-describedby="cf-email-err" style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"><sc-if value="{{ errEmailOn }}" hint-placeholder-val="{{ false }}"><p id="cf-email-err" style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#e8a88d;margin:7px 0 0">{{ errEmail }}</p></sc-if></div>
+      <div><label for="cf-country" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Country / Hiring Location <span style="text-transform:none;letter-spacing:0.04em">(optional)</span></label><input id="cf-country" name="country" autocomplete="country-name" placeholder="e.g. United States, Germany, Sweden..." style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"></div>
+      <sc-if value="{{ formIsRole }}" hint-placeholder-val="{{ true }}">
+        <div><label for="cf-role" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Role</label><input id="cf-role" name="role" required="" placeholder="e.g. Frontend-focused full-stack engineer" onInput="{{ onRole }}" aria-invalid="{{ roleInvalid }}" aria-describedby="cf-role-err" style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"><sc-if value="{{ errRoleOn }}" hint-placeholder-val="{{ false }}"><p id="cf-role-err" style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#e8a88d;margin:7px 0 0">{{ errRole }}</p></sc-if></div>
+      </sc-if>
+      <sc-if value="{{ formIsFree }}" hint-placeholder-val="{{ false }}">
+        <div><label for="cf-ptype" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Project type</label><input id="cf-ptype" name="ptype" placeholder="e.g. Full-stack MVP" style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"></div>
+        <div><label for="cf-timeline" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Approximate timeline</label><input id="cf-timeline" name="timeline" placeholder="e.g. 6–8 weeks" style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"></div>
+      </sc-if>
+      <div style="grid-column:1 / -1"><label for="cf-message" style="display:block;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;text-transform:uppercase;color:#9aa1ab;margin-bottom:7px">Message</label><textarea id="cf-message" name="message" rows="5" required="" onInput="{{ onMessage }}" aria-invalid="{{ messageInvalid }}" aria-describedby="cf-message-err" style="width:100%;box-sizing:border-box;background:rgba(246,244,239,0.05);border:1px solid rgba(232,230,223,0.18);border-radius:8px;padding:13px 14px;color:#e8e6df;resize:vertical;transition:border-color .15s" style-focus="border-color:var(--accent-lift)"></textarea><sc-if value="{{ errMessageOn }}" hint-placeholder-val="{{ false }}"><p id="cf-message-err" style="font-family:'JetBrains Mono',monospace;font-size:12px;line-height:1.5;color:#e8a88d;margin:7px 0 0">{{ errMessage }}</p></sc-if></div>
+      <div style="grid-column:1 / -1;display:flex;gap:11px;align-items:center">
+        <input type="checkbox" id="cf-resume" checked="{{ resumeReq }}" onChange="{{ toggleResumeReq }}" style="width:17px;height:17px;accent-color:var(--accent-lift);margin:0;flex:none;cursor:pointer">
+        <label for="cf-resume" style="font-size:14.5px;color:#c9cdd4;cursor:pointer">Please send me your current résumé</label>
+      </div>
+      <div style="grid-column:1 / -1;display:flex;flex-wrap:wrap;gap:16px;align-items:center">
+        <button type="submit" aria-busy="{{ sending }}" style="display:inline-flex;align-items:center;gap:9px;background:#e8e6df;color:#14171d;font-weight:600;font-size:15px;padding:14px 26px;border-radius:6px;border:1px solid #e8e6df;cursor:pointer;transition:background .18s,border-color .18s" style-hover="background:var(--accent-lift);border-color:var(--accent-lift)">{{ submitLabel }}</button>
+        <sc-if value="{{ notSending }}" hint-placeholder-val="{{ true }}"><span style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:#9aa1ab">Opens a pre-filled email in your mail app — nothing is stored on this site.</span></sc-if>
+        <sc-if value="{{ sending }}" hint-placeholder-val="{{ false }}"><span role="status" style="font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--accent-lift)">Opening your mail app… Didn&rsquo;t open? Email <a href="{{ mailHref }}" style="color:var(--accent-lift)">{{ email }}</a> directly.</span></sc-if>
+      </div>
+    </form>
+    <div style="margin-top:34px;border-top:1px solid rgba(232,230,223,0.12);padding-top:22px;display:flex;flex-wrap:wrap;gap:12px 28px;font-family:'JetBrains Mono',monospace;font-size:13px;align-items:baseline">
+      <span style="color:#9aa1ab;font-size:11px;letter-spacing:0.16em;text-transform:uppercase">Prefer direct?</span>
+      <a href="{{ mailHref }}" style="color:var(--accent-lift);text-decoration:none" style-hover="text-decoration:underline">{{ email }}</a>
+      <a href="https://www.linkedin.com/in/jack-amsterdam/" target="_blank" rel="noopener noreferrer" onClick="{{ evt.linkedin }}" style="color:var(--accent-lift);text-decoration:none" style-hover="text-decoration:underline">LinkedIn ↗</a>
+      <a href="https://github.com/jackamsterdam" target="_blank" rel="noopener noreferrer" onClick="{{ evt.github }}" style="color:var(--accent-lift);text-decoration:none" style-hover="text-decoration:underline">GitHub ↗</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer style="background:#101318;color:#9aa1ab;border-top:1px solid rgba(232,230,223,0.1);padding:26px clamp(20px,5vw,56px) 34px">
+  <div style="max-width:1240px;margin:0 auto;display:flex;flex-wrap:wrap;gap:14px 36px;align-items:baseline;justify-content:space-between">
+    <div style="font-size:13px">© 2026 Jack Amsterdam · Remote · US Citizen · EU Work Authorization</div>
+    <div style="display:flex;flex-wrap:wrap;gap:20px;font-family:'JetBrains Mono',monospace;font-size:12px">
+      <a href="#work" style="color:#c9cdd4;text-decoration:none" style-hover="color:var(--accent-lift)">Work</a>
+      <a href="#experience" style="color:#c9cdd4;text-decoration:none" style-hover="color:var(--accent-lift)">Experience</a>
+      <a href="#ai-engineering" style="color:#c9cdd4;text-decoration:none" style-hover="color:var(--accent-lift)">AI</a>
+      <a href="#about" style="color:#c9cdd4;text-decoration:none" style-hover="color:var(--accent-lift)">About</a>
+      <a href="https://github.com/jackamsterdam" target="_blank" rel="noopener noreferrer" onClick="{{ evt.github }}" style="color:#c9cdd4;text-decoration:none" style-hover="color:var(--accent-lift)">GitHub ↗</a>
+      <a href="https://www.linkedin.com/in/jack-amsterdam/" target="_blank" rel="noopener noreferrer" onClick="{{ evt.linkedin }}" style="color:#c9cdd4;text-decoration:none" style-hover="color:var(--accent-lift)">LinkedIn ↗</a>
+      <a href="https://wakatime.com/@jackamsterdam" target="_blank" rel="noopener noreferrer" onClick="{{ evt.wakatime }}" style="color:#c9cdd4;text-decoration:none" style-hover="color:var(--accent-lift)">WakaTime ↗</a>
+      <button type="button" onClick="{{ togglePrivacy }}" aria-expanded="{{ privacyOpen }}" style="font-family:'JetBrains Mono',monospace;font-size:12px;color:#c9cdd4;background:none;border:none;padding:0;cursor:pointer" style-hover="color:var(--accent-lift)">Privacy</button>
+    </div>
+  </div>
+  <sc-if value="{{ privacyOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="max-width:1240px;margin:22px auto 0;border:1px solid rgba(232,230,223,0.14);border-radius:12px;padding:22px 24px">
+      <div style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:#9aa1ab;margin-bottom:12px">Privacy Notice · July 2026</div>
+      <ul style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px">
+        <li style="font-size:13.5px;line-height:1.6;color:#c9cdd4">— This site sets no cookies and uses no tracking, analytics or advertising.</li>
+        <li style="font-size:13.5px;line-height:1.6;color:#c9cdd4">— Nothing you type here is stored or transmitted by this site. The contact form only opens a pre-filled email in your own mail app; your message goes directly to my inbox and is used solely to reply to you.</li>
+        <li style="font-size:13.5px;line-height:1.6;color:#c9cdd4">— External links (GitHub, LinkedIn, WakaTime, live demos) lead to third-party services governed by their own privacy policies.</li>
+        <li style="font-size:13.5px;line-height:1.6;color:#c9cdd4">— Questions? Email <a href="{{ mailHref }}" style="color:var(--accent-lift)">{{ email }}</a>.</li>
+      </ul>
+    </div>
+  </sc-if>
+</footer>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;accent&quot;: {&quot;editor&quot;: &quot;color&quot;, &quot;default&quot;: &quot;#3d6a9e&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;options&quot;: [&quot;#3d6a9e&quot;, &quot;#2f66d8&quot;, &quot;#2c8b96&quot;, &quot;#5b6472&quot;], &quot;section&quot;: &quot;Theme&quot;},
+  &quot;email&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;JackAmsterdam@gmail.com&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Contact&quot;},
+  &quot;showFreelance&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Sections&quot;}
+}">
+class Component extends DCLogic {
+  state = { isMobile: typeof window !== "undefined" && window.innerWidth < 1060, menuOpen: false, formMode: "role", aiStep: 0, privacyOpen: false, resumeReq: false, errors: {}, submitAttempted: false, sending: false };
+
+  vacTech = ["React", "TypeScript", "Redux", "Node.js", "Express", "MySQL", "Socket.io", "JWT", "MUI"];
+  vacDemos = ["React + TypeScript interface", "Redux state management", "Node.js + Express backend", "MySQL relational database", "JWT authentication", "Role-based user / admin authorization", "Real-time updates via Socket.io", "Image upload and handling", "Joi validation at API boundaries", "Rate limiting", "Middleware security protections", "Centralized error handling", "Dashboard & reporting visualization", "Complete CRUD functionality"];
+  vacDecisions = [
+    { t: "Separation of concerns", d: "The frontend is split into models, services, state and components, so UI, data access and domain logic can evolve independently." },
+    { t: "Layered backend", d: "Routes, middleware, business logic and data access live in distinct layers, keeping the API predictable and testable." },
+    { t: "Relational modeling", d: "Users, vacations and follows are relational tables — follows as a join table, so integrity lives in the database rather than application code." },
+    { t: "Protected admin operations", d: "Role-based authorization guards every administrative mutation on the server — not just the admin UI." },
+    { t: "Validation at the boundary", d: "Joi schemas validate every request at the API edge, before anything reaches business logic." },
+    { t: "Real-time by event", d: "Socket.io broadcasts only relevant changes, keeping connected clients consistent without polling." },
+    { t: "Centralized failure handling", d: "Errors funnel through one handler that logs them and returns consistent, safe responses." }
+  ];
+  vacModern = ["Current React and build tooling", "Broader automated test coverage", "Containerized deployment", "Managed cloud database", "Improved observability", "CI/CD pipeline", "Refined accessibility", "Updated dependency versions"];
+  superTech = ["Angular", "TypeScript", "Node.js", "Express", "MongoDB", "Mongoose"];
+  superDemos = ["Authentication & authorization", "Product & category organization", "Cart add, update & delete", "Checkout & ordering workflow", "Receipt generation", "Administrator inventory tools", "Reusable Angular components", "Reactive & template-driven forms", "Custom pipes", "Enums & typed models", "Node.js REST API", "MongoDB with Mongoose"];
+  entPoints = ["Microsoft Dynamics 365 CRM development", "Multiple enterprise client engagements — incl. global shipping (ZIM) & healthcare", "Sales, marketing & customer-service workflows", "JavaScript & TypeScript development", "User-interface and business functionality", "Backend integrations & automation", "REST API work", "Azure DevOps", "Agile Scrum — user stories & tasks", "Development, QA & production deployment"];
+  capGroups = [
+    { n: "01", t: "Frontend Systems", items: ["React", "TypeScript & JavaScript", "Redux", "Responsive interfaces", "Reusable components", "React Hook Form & MUI", "Vue.js & Angular"] },
+    { n: "02", t: "Backend & APIs", items: ["Node.js", "Express", "REST APIs", "Layered architecture", "Middleware", "Centralized error handling"] },
+    { n: "03", t: "Data", items: ["MySQL", "MongoDB & Mongoose", "Relational modeling", "CRUD workflows", "Parameterized queries"] },
+    { n: "04", t: "Security & Reliability", items: ["JWT", "Role-based authorization", "Joi validation", "Rate limiting", "Input sanitization", "Error logging & request protections"] },
+    { n: "05", t: "Real-Time & Product", items: ["Socket.io", "Image handling", "Admin dashboards", "Reporting", "Payments", "Chat interfaces"] },
+    { n: "06", t: "Delivery", items: ["Git", "Azure DevOps", "Agile Scrum", "QA & production deployment", "Remote collaboration", "Cloud deployment"] }
+  ];
+  aiTools = ["Claude Code", "Claude Cowork", "Reusable skills", "Plugins", "Specialized agents", "Structured plans", "Evidence-driven QA"];
+  AI = [
+    { label: "Objective", desc: "A concrete outcome with acceptance criteria, defined before any code is written." },
+    { label: "Structured Context", desc: "Durable project instructions, conventions and domain knowledge the agent can rely on across sessions — not re-prompted from scratch." },
+    { label: "Skills & Tools", desc: "Reusable skills and plugins that encode repeatable procedures once, then apply them consistently everywhere." },
+    { label: "Specialized Agent", desc: "The right agent role for the stage — research, implementation or QA — with clean handoffs between them." },
+    { label: "Implementation", desc: "Work broken into reviewable increments that follow a structured plan instead of a single opaque generation." },
+    { label: "Automated Checks", desc: "Builds, tests and verification steps that must pass before the work is allowed to move forward." },
+    { label: "Human Review", desc: "I read the diffs, question the decisions and own every judgment call. The agent proposes; I decide." },
+    { label: "Ship", desc: "Merged, documented, and fed back into better instructions and skills for the next cycle." }
+  ];
+  aiPoints = [
+    { t: "Foundation first", d: "My flagship applications were built before generative coding assistants — the underlying engineering knowledge is mine." },
+    { t: "Supplement, not substitute", d: "AI raises my speed, research depth and verification rigor. It does not stand in for understanding the system beneath the code." },
+    { t: "Reusable leverage", d: "I build skills, plugins and specialized agent roles — durable workflows and even purpose-built agents, not one-off prompts." },
+    { t: "Continuous adaptation", d: "Six years of self-directed learning, now applied to the fastest-moving layer of the modern stack." }
+  ];
+  tcTech = ["React", "TypeScript", "Node.js", "MySQL", "Stripe", "Socket.io", "JWT"];
+  tcPoints = ["Secure authentication & authorization with JWT", "Stripe integration for credit-card payments", "Real-time chat support over Socket.io", "Browse, mint, buy & resell flows", "Interactive card interfaces", "Full product ownership — data model to deployment"];
+  services = ["React & TypeScript interfaces", "Full-stack MVP development", "Node.js APIs", "Authentication & user roles", "Real-time chat & updates", "Stripe integration", "Improving existing applications", "AI-assisted workflow & automation systems"];
+  rutgersHonors = ["Summa Cum Laude", "3.94 / 4.0 GPA", "Phi Beta Kappa", "Honors student", "Dean's List every semester"];
+  yamTech = ["Node.js", "TypeScript", "Express", "MySQL", "Joi", "Winston", "Mocha & Chai", "express-rate-limit"];
+  yamDemos = ["Layered architecture — controller / business logic / data access", "OOP models instead of object literals (OrderModel → OnlineOrderModel)", "Promisified data access with parameterized queries — SQL-injection safe", "Joi validation with strict per-field rules at the API boundary", "XSS sanitization middleware", "Rate limiting — HTTP 429 on abuse", "Centralized error handler + 404 catch-all route", "Winston request & error logging to file", "Mocha + Chai API tests, incl. error cases", "Published to npm with seed SQL, README and run instructions"];
+
+  aiBtnBase = { display: "flex", alignItems: "baseline", gap: "14px", width: "100%", textAlign: "left", background: "transparent", border: "none", borderTop: "1px solid rgba(232,230,223,0.14)", padding: "16px 14px", color: "#e8e6df", cursor: "pointer", transition: "background .15s, box-shadow .15s" };
+  aiBtnActive = { display: "flex", alignItems: "baseline", gap: "14px", width: "100%", textAlign: "left", background: "rgba(246,244,239,0.06)", border: "none", borderTop: "1px solid rgba(232,230,223,0.14)", padding: "16px 14px", color: "#f6f4ef", cursor: "pointer", boxShadow: "inset 3px 0 0 var(--accent-lift)", transition: "background .15s, box-shadow .15s" };
+  modeBase = { flex: "1 1 240px", textAlign: "left", background: "transparent", border: "1px solid rgba(232,230,223,0.2)", borderRadius: "10px", padding: "16px 18px", color: "#e8e6df", cursor: "pointer", transition: "border-color .15s, background .15s" };
+  modeActive = { flex: "1 1 240px", textAlign: "left", background: "color-mix(in srgb, var(--accent) 16%, transparent)", border: "1px solid var(--accent-lift)", borderRadius: "10px", padding: "16px 18px", color: "#f6f4ef", cursor: "pointer", transition: "border-color .15s, background .15s" };
+
+  componentDidMount() {
+    this.applyTheme();
+    this._onRes = () => {
+      const m = window.innerWidth < 1060;
+      if (m !== this.state.isMobile) this.setState({ isMobile: m, menuOpen: false });
+    };
+    window.addEventListener("resize", this._onRes);
+  }
+  componentWillUnmount() { window.removeEventListener("resize", this._onRes); }
+  componentDidUpdate(prev) { if (prev.accent !== this.props.accent) this.applyTheme(); }
+  applyTheme() { try { document.documentElement.style.setProperty("--accent", this.props.accent ?? "#3d6a9e"); } catch (_) {} }
+  email() { return this.props.email ?? "JackAmsterdam@gmail.com"; }
+  track(name) { try { (window.dataLayer = window.dataLayer || []).push({ event: name, ts: Date.now() }); (window.__jaEvents = window.__jaEvents || []).push(name); console.debug("[analytics]", name); } catch (_) {} }
+  h(key, fn) { this._h = this._h || {}; if (!this._h[key]) this._h[key] = fn; return this._h[key]; }
+  evt() {
+    if (!this._evtO) {
+      const m = (n) => () => this.track(n);
+      this._evtO = { heroWork: m("hero_view_work_clicked"), github: m("github_clicked"), linkedin: m("linkedin_clicked"), wakatime: m("wakatime_clicked"), vacLive: m("vacation_live_demo_clicked"), vacRepo: m("vacation_repository_clicked"), superLive: m("supermarket_live_demo_clicked"), superRepo: m("supermarket_repository_clicked"), yamRepo: m("yammie_repository_clicked"), yamNpm: m("yammie_npm_clicked"), yamLive: m("yammie_live_api_clicked") };
+    }
+    return this._evtO;
+  }
+  submit(e) {
+    e.preventDefault();
+    const f = new FormData(e.target), g = (k) => String(f.get(k) || "").trim();
+    const role = this.state.formMode === "role";
+    const keys = role ? ["name", "company", "email", "role", "message"] : ["name", "company", "email", "message"];
+    const errs = {};
+    keys.forEach((k) => { const m = this.vMsg(k, g(k)); if (m) errs[k] = m; });
+    if (Object.keys(errs).length) {
+      this.setState({ errors: errs, submitAttempted: true });
+      const ids = { name: "cf-name", company: "cf-company", email: "cf-email", role: "cf-role", message: "cf-message" };
+      const first = keys.find((k) => errs[k]);
+      setTimeout(() => { try { const el = document.getElementById(ids[first]); if (el) el.focus(); } catch (_) {} }, 30);
+      return;
+    }
+    this.setState({ errors: {}, submitAttempted: false, sending: true });
+    clearTimeout(this._sndT);
+    this._sndT = setTimeout(() => this.setState({ sending: false }), 4500);
+    const subject = [role ? "Role Opportunity" : "Freelance Project", g("company"), g("country")].filter(Boolean).join(" — ");
+    const L = ["Name: " + g("name"), "Company: " + g("company"), "Email: " + g("email")];
+    if (g("country")) L.push("Country / Hiring location: " + g("country"));
+    if (role) L.push("Role: " + g("role")); else { L.push("Project type: " + g("ptype")); L.push("Approximate timeline: " + g("timeline")); }
+    L.push("Résumé requested: " + (this.state.resumeReq ? "Yes" : "No"));
+    L.push("", g("message"));
+    this.track("contact_submitted");
+    const url = "mailto:" + this.email() + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(L.join("\n"));
+    setTimeout(() => { try { const a = document.createElement("a"); a.href = url; document.body.appendChild(a); a.click(); a.remove(); } catch (_) { window.location.href = url; } }, 60);
+  }
+  vMsg(k, v) {
+    if (k === "email") return !v ? "Please enter your email address." : (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) ? "" : "Please enter a valid email address.");
+    if (v) return "";
+    return { name: "Please enter your name.", company: "Please enter the company name.", role: "Please enter the role you’re hiring for.", message: "Please tell me a little about your opportunity." }[k] || "";
+  }
+  liveCheck(k, val) {
+    if (!this.state.submitAttempted) return;
+    const m = this.vMsg(k, String(val || "").trim());
+    if ((m || "") !== ((this.state.errors || {})[k] || "")) this.setState((s) => ({ errors: { ...s.errors, [k]: m } }));
+  }
+  requestResume() {
+    this.setState({ formMode: "role", resumeReq: true, menuOpen: false });
+    this.track("resume_requested");
+    clearTimeout(this._rrT);
+    const done = () => { clearTimeout(this._rrT); window.removeEventListener("scrollend", done); try { const el = document.getElementById("cf-name"); if (el) el.focus({ preventScroll: true }); } catch (_) {} };
+    this._rrT = setTimeout(done, 950);
+    window.addEventListener("scrollend", done);
+  }
+  renderVals() {
+    const role = this.state.formMode === "role", E = this.state.errors || {};
+    const i = this.state.aiStep;
+    const sel = this.AI[i];
+    return {
+      isMobile: this.state.isMobile,
+      isDesktop: !this.state.isMobile,
+      menuOpen: this.state.menuOpen,
+      menuLabel: this.state.menuOpen ? "Close" : "Menu",
+      toggleMenu: this.h("tm", () => this.setState((s) => ({ menuOpen: !s.menuOpen }))),
+      closeMenu: this.h("cm", () => this.setState({ menuOpen: false })),
+      privacyOpen: this.state.privacyOpen,
+      togglePrivacy: this.h("tp", () => this.setState((s) => ({ privacyOpen: !s.privacyOpen }))),
+      email: this.email(),
+      mailHref: "mailto:" + this.email(),
+      evt: this.evt(),
+      showFreelance: this.props.showFreelance ?? true,
+      vacTech: this.vacTech, vacDemos: this.vacDemos, vacDecisions: this.vacDecisions, vacModern: this.vacModern,
+      superTech: this.superTech, superDemos: this.superDemos,
+      entPoints: this.entPoints, capGroups: this.capGroups,
+      aiTools: this.aiTools, aiPoints: this.aiPoints,
+      aiSteps: this.AI.map((s, k) => ({
+        num: String(k + 1).padStart(2, "0"),
+        label: s.label,
+        active: k === i,
+        pick: this.h("ai" + k, () => this.setState({ aiStep: k })),
+        style: k === i ? this.aiBtnActive : this.aiBtnBase
+      })),
+      aiSel: { label: sel.label, desc: sel.desc, count: String(i + 1).padStart(2, "0") + " / 08" },
+      tcTech: this.tcTech, tcPoints: this.tcPoints, services: this.services,
+      rutgersHonors: this.rutgersHonors,
+      yamTech: this.yamTech, yamDemos: this.yamDemos,
+      formIsRole: role, formIsFree: !role,
+      pickRole: this.h("pr", () => { this.setState({ formMode: "role" }); this.track("role_contact_started"); }),
+      pickFree: this.h("pf", () => { this.setState({ formMode: "freelance" }); this.track("freelance_contact_started"); }),
+      requestResume: this.h("rr", () => this.requestResume()),
+      pickFreeNav: this.h("pfn", () => { this.setState({ formMode: "freelance", menuOpen: false }); this.track("freelance_contact_started"); }),
+      sending: this.state.sending, notSending: !this.state.sending,
+      resumeReq: this.state.resumeReq,
+      toggleResumeReq: this.h("trq", (e) => this.setState({ resumeReq: e.target.checked })),
+      errName: E.name, errNameOn: !!E.name, nameInvalid: !!E.name, onName: this.h("lvn", (e) => this.liveCheck("name", e.target.value)),
+      errCompany: E.company, errCompanyOn: !!E.company, companyInvalid: !!E.company, onCompany: this.h("lvc", (e) => this.liveCheck("company", e.target.value)),
+      errEmail: E.email, errEmailOn: !!E.email, emailInvalid: !!E.email, onEmail: this.h("lve", (e) => this.liveCheck("email", e.target.value)),
+      errRole: E.role, errRoleOn: !!E.role, roleInvalid: !!E.role, onRole: this.h("lvr", (e) => this.liveCheck("role", e.target.value)),
+      errMessage: E.message, errMessageOn: !!E.message, messageInvalid: !!E.message, onMessage: this.h("lvm", (e) => this.liveCheck("message", e.target.value)),
+      roleBtnStyle: role ? this.modeActive : this.modeBase,
+      freeBtnStyle: !role ? this.modeActive : this.modeBase,
+      submitContact: this.h("sub", (e) => this.submit(e)),
+      submitLabel: this.state.sending ? "Opening your mail app…" : (role ? "Send — Discuss a Role" : "Send — Discuss a Project")
+    };
+  }
+}
+</script>
+</body>
+</html>
